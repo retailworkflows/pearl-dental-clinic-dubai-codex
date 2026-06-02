@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://retailworkflows.github.io/pearl-dental-clinic-dubai-codex/sitemap-index.xml

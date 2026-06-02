@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Pearl Dental Clinic interior placeholder">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.55" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#99f6e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#room)"/>
+  <rect x="70" y="90" width="1060" height="330" rx="28" fill="#ffffff" fill-opacity="0.72"/>
+  <rect x="110" y="290" width="360" height="84" rx="20" fill="#0f4c81" fill-opacity="0.85"/>
+  <rect x="560" y="140" width="330" height="210" rx="26" fill="#0d9488" fill-opacity="0.18" stroke="#0d9488" stroke-opacity="0.4"/>
+  <circle cx="760" cy="245" r="68" fill="#ffffff"/>
+  <path d="M725 244 C728 207 759 192 785 218 C811 245 797 308 760 336 C724 306 700 276 725 244Z" fill="#0f4c81"/>
+  <text x="110" y="180" fill="#0f172a" font-family="Arial, sans-serif" font-size="48" font-weight="700">Friendly dental care</text>
+  <text x="110" y="236" fill="#334155" font-family="Arial, sans-serif" font-size="28">Smoke-test placeholder, no AI image credits used</text>
+  <text x="110" y="348" fill="#ffffff" font-family="Arial, sans-serif" font-size="26" font-weight="700">Business Bay</text>
+</svg>
